@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+.DS_Store
+*.crc
+
+# base d'historique locale et métastore Spark
+data/smartenergy.db
+metastore_db/
+spark-warehouse/
+derby.log

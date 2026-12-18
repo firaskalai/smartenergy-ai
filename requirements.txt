@@ -1,0 +1,10 @@
+# SmartEnergy AI — versions testées (Python 3.12 ; compatible 3.10 à 3.13)
+# PySpark DOIT correspondre à la version de Spark qui a sauvegardé le modèle (Colab : pyspark 4.0.5).
+pyspark==4.0.5
+streamlit>=1.67,<2
+plotly>=6.0
+pandas>=2.2,<3
+numpy>=1.26,<3
+matplotlib>=3.8
+reportlab>=4.0
+pytest>=8.0
